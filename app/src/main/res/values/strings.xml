@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Cyber Suraksha</string>
+    <string name="app_tagline">Your Digital Safety, Our Priority.</string>
+    <string name="developer_credit_label">APP DEVELOPER</string>
+    <string name="developer_credit_name">NAME : UBAID BHAI</string>
+    <string name="app_version_label">Version 1.0</string>
+    <string name="cd_app_logo">Cyber Suraksha shield emblem</string>
+    <string name="cd_hero_banner">Cyber Suraksha digital defense shield banner</string>
+    <string name="cd_academy_banner">Ethical Hacking Academy circuit padlock illustration</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_settings">Open Settings</string>
+    <string name="cd_about">About Cyber Suraksha</string>
+</resources>

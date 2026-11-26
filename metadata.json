@@ -1,0 +1,6 @@
+{
+  "name": "Cyber Suraksha",
+  "description": "Cybersecurity education, link safety checker, QR scanner, scam awareness, ethical hacking academy, practice lab, and Hinglish AI cyber assistant by Ubaid Bhai.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
